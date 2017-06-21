@@ -31,8 +31,8 @@ Jump lists were introduced with Windows 7, (and may have been removed in Windows
 
 1.  Execute the ToClipboard MSI installer. 
     It'll install to C:\ProgramFiles (x86)\ToClipboard. 
-    There should be a shortcut put on the desktop as well.
-2.  Run the application. 
+    There should be a shortcut put on the desktop as well.    
+2.  Run the application (The program will run for the first time automatically). 
 3.  Right click the application on the taskbar, and pin it there.
 4.  Fill in a title and password
 5.  link it to a game (copy from an explorer window the full path to the file). 
