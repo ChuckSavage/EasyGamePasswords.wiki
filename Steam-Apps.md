@@ -11,7 +11,7 @@ To begin with,
 **Note 1**
 **The App and Icon** can be found by right clicking your desktop shortcut for the game, Properties. It will be in the URL box, copy and paste that.
 
-If the game doesn't install with a desktop icon to click, you can find the number by opening the steam app, go to store, find your game. There will be a small URL for the game with the number in it on the page, something like `http://store.steampowered.com/app/1111111/game name here/`.
+If the game doesn't install with a desktop icon to click, you can find the number by opening the steam app, go to store, find your game. There will be a small URL for the game with the number in it on the page, something like `http://store.steampowered.com/app/99999/game name here/`.
 
 **Note 2**
 To get the correct icon for the application, be sure the tile (and or the clipboard text, if you're not using it) contains enough common words to match the directory and executable for the application.
